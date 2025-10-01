@@ -1,97 +1,63 @@
 body {
-  width: 280px;
   margin: 0;
-  padding: 0;
+  font-family: "Outfit", sans-serif;
+  background-color: rgba(213, 225, 239, 1);
 }
 
-.shooter-1 {
-  padding: 55px 0 55px 0;
-
-  background-color: #fcf8e3;
-  border-bottom: 1px dashed #cccccc;
-}
-
-.shooter-2 {
-  padding: 55px 0 55px 0;
-
-  background-color: #d9edf7;
-}
-
-.target {
+main {
   display: flex;
-  justify-content: space-between;
-  width: 200px;
-  height: 25px;
-  margin: 0 auto;
-  padding: 10px 15px 10px 15px;
-  overflow: hidden;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh ;
+}
 
-  list-style: none;
+.qr-code-content h1 {
+  color: rgba(31, 49, 79, 1);
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 28px;
+  margin-bottom: 16px;
+  text-align: center;
+}
 
+
+.qr-code-content p {
+  color: rgba(104, 119, 141, 1);
+  margin: 0;
+  font-size: 15px;
+  line-height: 21px;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.qr-code-container {
+  position:relative;
   background-color: white;
-  border-radius: 2px;
-  box-shadow: 0 0 3px rgba(0, 0, 0, 0.5);
+  border-radius: 20px;
+  box-shadow: 0px 25px 25px 0px rgba(0, 0, 0, 0.05);
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 auto;
+  width: 320px;
 }
 
-li {
-  position: relative;
-
-  width: 22px;
-  height: 22px;
-
-  font-size: 0;
-
-  background-color: #333333;
-  border: 1px solid black;
-  border-radius: 50%;
+.qr-code-container .qr-code-background {
+  margin-top:16px;
+  margin-bottom: 24px;
 }
 
-.hitbox{
-  width: 10px;
-  height: 10px;
-  margin: 6px auto;
-
-  background-color: #999999;
-  border-radius: 50%;
+.qr-code-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 32px;
 }
 
-.lever{
+
+.qr-code-content .qr-code {
   position: absolute;
-  top: -2px;
-  left: -2px;
-
-  width: 26px;
-  height: 26px;
-
-  background-color: #f5f5f5;
-  border-radius: 50%;
-  box-shadow: 0 0 2px rgba(0, 0, 0, 0.5);
-}
-
-span{
-  position: absolute;
-  top: 12px;
-  left: 11px;
-
-  width: 5px;
-  height: 25px;
-
-  background-color: #f5f5f5;
-  box-shadow: -1px 15px 2px rgba(0, 0, 0, 0.3), 1px 15px 2px rgba(0, 0, 0, 0.3);
-}
-
-.shooter-1 .miss .lever{
-  display: none;
-}
-
-.shooter-2 li:nth-child(1) .lever{
-  display: none;
-}
-
-.shooter-2 li:nth-child(4) .lever{
-  display: none;
-}
-
-.shooter-2 li:nth-child(5) .lever{
-  display: none;
+  top: 80px;
 }
